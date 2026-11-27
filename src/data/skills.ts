@@ -1,0 +1,53 @@
+export const skills = [
+  {
+    name: 'Frontend',
+    symbol: '</>',
+    description: 'Interfaces que aproximam pessoas e tecnologia.',
+    items: [
+      'HTML5',
+      'CSS3',
+      'JavaScript',
+      'TypeScript',
+      'React',
+      'Tailwind CSS',
+      'Desenvolvimento responsivo',
+      'UI/UX',
+    ],
+  },
+  {
+    name: 'Backend & dados',
+    symbol: '{ }',
+    description: 'Estruturas sólidas para sistemas de verdade.',
+    items: [
+      'Node.js',
+      'PostgreSQL',
+      'Supabase',
+      'SQL',
+      'APIs REST',
+      'Autenticação',
+      'Row Level Security',
+      'Webhooks',
+      'Edge Functions',
+    ],
+  },
+  {
+    name: 'IA & automação',
+    symbol: '✳',
+    description: 'Menos tarefas repetitivas. Mais possibilidades.',
+    items: [
+      'n8n',
+      'Large Language Models',
+      'Engenharia de prompts',
+      'Agentes de IA',
+      'Automação de processos',
+      'Integração entre sistemas',
+      'Workflows automatizados',
+    ],
+  },
+  {
+    name: 'Ferramentas & infraestrutura',
+    symbol: '>_',
+    description: 'Do primeiro commit à evolução contínua.',
+    items: ['Git', 'GitHub', 'Docker', 'Linux', 'Postman', 'VS Code', 'Lovable'],
+  },
+];

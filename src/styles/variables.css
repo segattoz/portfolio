@@ -1,0 +1,13 @@
+:root {
+  --bg: #090a0b;
+  --bg-secondary: #101113;
+  --surface: #141619;
+  --text: #eeeee9;
+  --muted: #a4a6ad;
+  --accent: #b4caff;
+  --blue: #557fff;
+  --line: #ffffff20;
+  --font-body: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

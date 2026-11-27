@@ -1,0 +1,264 @@
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  background: #0b0d10;
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.intro-overlay > span {
+  font: 140px var(--font-display);
+  letter-spacing: -15px;
+}
+.intro-overlay > span > span {
+  color: var(--accent);
+}
+.intro-overlay > button {
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  pointer-events: auto;
+  background: none;
+  border: 0;
+  font: 12px var(--font-mono);
+  color: #a7b3c8;
+}
+.intro-overlay > small {
+  position: absolute;
+  bottom: 40px;
+  font: 10px var(--font-mono);
+  letter-spacing: 2px;
+  color: #71809b;
+}
+.developer-tools {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.developer-tools > button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 0;
+  color: #9ba4b4;
+  padding: 5px;
+}
+.developer-tools > button:hover {
+  color: white;
+}
+.developer-tools kbd {
+  font: 10px var(--font-mono);
+  border: 1px solid var(--line);
+  padding: 3px 5px;
+}
+.tool-dialog {
+  padding: 0;
+  background: #101318;
+  color: #e3e8f0;
+  border: 1px solid #ffffff30;
+  width: min(700px, calc(100% - 32px));
+  max-height: 80svh;
+  box-shadow: 0 30px 140px #000b;
+  margin: auto;
+}
+.tool-dialog::backdrop {
+  background: #000b;
+  backdrop-filter: blur(7px);
+}
+.dialog-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 22px;
+  border-bottom: 1px solid var(--line);
+  font: 11px var(--font-mono);
+  letter-spacing: 1px;
+  color: #909db3;
+}
+.dialog-topline > button {
+  background: none;
+  border: 0;
+  padding: 5px;
+  display: flex;
+  color: #c3ccda;
+}
+.dialog-footnote {
+  padding: 14px 22px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font: 10px var(--font-mono);
+  color: #7c899f;
+}
+.command-input {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding: 22px;
+  color: #8f9fb9;
+}
+.command-input input {
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 19px;
+  width: 100%;
+  outline: 0;
+}
+.command-input input:focus-visible {
+  outline: 0;
+}
+.command-results {
+  max-height: 48svh;
+  overflow: auto;
+  padding: 8px 12px 15px;
+  scrollbar-width: thin;
+}
+.command-results button {
+  background: none;
+  border: 0;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  text-align: left;
+  font-size: 15px;
+  color: #bfc9da;
+}
+.command-results button[aria-selected='true'] {
+  background: #b4caff12;
+  color: #e8efff;
+}
+.command-results small {
+  font: 10px var(--font-mono);
+  color: #7f91ac;
+  text-align: right;
+}
+.command-results > p {
+  padding: 20px;
+  font-size: 15px;
+}
+.terminal-dialog {
+  width: min(840px, calc(100% - 32px));
+}
+.terminal-output {
+  height: 360px;
+  overflow: auto;
+  padding: 25px;
+  font: 12px/1.9 var(--font-mono);
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+.terminal-welcome {
+  color: #b6c9ef;
+}
+.terminal-welcome span {
+  color: #7988a0;
+}
+.terminal-welcome b {
+  font-weight: 400;
+  color: #e0eaff;
+}
+.terminal-entry {
+  margin-top: 22px;
+}
+.terminal-entry > div {
+  color: #c5d3eb;
+}
+.terminal-entry > div > span {
+  color: #759bcf;
+}
+.terminal-entry pre {
+  font: inherit;
+  margin: 10px 0 0;
+  color: #a5b2c8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.terminal-input {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 25px;
+  border-top: 1px solid var(--line);
+  font: 13px var(--font-mono);
+}
+.terminal-input > span {
+  color: #94b5e5;
+}
+.terminal-input input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: 0;
+  outline: 0;
+  color: #dbe8ff;
+  font: inherit;
+}
+.terminal-input button {
+  background: #ffffff08;
+  border: 1px solid var(--line);
+  padding: 6px 10px;
+  font-size: 10px;
+  color: #9cabc0;
+}
+@media (max-width: 767px) {
+  .developer-tools {
+    gap: 12px;
+  }
+  .developer-tools kbd {
+    display: none;
+  }
+  .dialog-footnote {
+    font-size: 9px;
+    padding-inline: 17px;
+  }
+  .terminal-output {
+    padding: 20px;
+    height: 360px;
+    font-size: 11px;
+  }
+  .terminal-input {
+    padding-inline: 18px;
+  }
+  .command-input input {
+    font-size: 16px;
+  }
+  .command-results button {
+    font-size: 14px;
+  }
+  .tool-dialog {
+    max-height: 85svh;
+  }
+  .intro-overlay > span {
+    font-size: 100px;
+    letter-spacing: -10px;
+  }
+}
+@keyframes dialog-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.tool-dialog[open] {
+  animation: dialog-enter 0.2s ease-out;
+}
+.terminal-output {
+  font-size: 13px;
+}
+@media (max-width: 767px) {
+  .terminal-output {
+    font-size: 12px;
+  }
+}
